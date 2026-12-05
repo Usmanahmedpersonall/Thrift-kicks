@@ -60,50 +60,33 @@
  .galleryViewer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.galleryViewer img{width:100%;height:220px;object-fit:contain;background:#eee9df;border-radius:10px;cursor:zoom-in;transition:transform .2s}.galleryViewer img.zoomed{transform:scale(1.4);cursor:zoom-out}@media(max-width:600px){.galleryViewer{grid-template-columns:1fr}}
 .reviewForm{max-width:680px;margin:35px auto 0;padding:25px;background:#fff;border:1px solid #e8e2d8;border-radius:14px}.adminReviewActions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.adminReviewActions button{padding:8px 12px;border:1px solid #ddd;border-radius:7px;background:#fff}
 
-/* THRIFT KICKS — warm editorial sneaker aesthetic */
-:root{--ink:#191d1a;--cream:#f4f0e7;--orange:#c87552;--muted:#77786f;--line:#ded8cc;--white:#fffdf8;--green:#637b62;--shadow:0 22px 60px #191d1a18}
-body{background:#f4f0e7;color:#191d1a}
-.topline{background:#d9dfcf;color:#263127;letter-spacing:1.25px}
-.header{background:#191d1a}
-.monogram{border-color:#c87552;color:#e0a184;border-radius:9px;transform:none}
-.nav a:hover,.nav button:hover,.footer a:hover{color:#e0a184}
-.hero{background:#191d1a}
-.heroText .eyebrow,.eyebrow{color:#c87552}
-.hero h1 span{color:#d99573}
-.heroVisual{background:radial-gradient(circle at 55% 45%,#6a5143 0,#343b34 40%,#191d1a 76%)}
-.btn{background:#c87552;color:#191d1a;border-radius:8px;transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 10px 24px #191d1a22}
-.btn.dark{background:#191d1a;color:#f4f0e7}
-.btn.line{border-color:#a7a294;color:#191d1a}
-.section{background:#f4f0e7}
-.sectionHead h2,.specialCopy h2{letter-spacing:-1.2px}
-.product,.specialProduct,.reviewCard,.feature{border-radius:16px}
-.product{border:1px solid #e4ded2;overflow:hidden;box-shadow:0 8px 24px #191d1a08;transition:transform .22s ease,box-shadow .22s ease}
-.product:hover{transform:translateY(-5px);box-shadow:0 18px 36px #191d1a14}
-.productImage{background:#ebe6dc}
-.productInfo{background:#fffdf8}
-.product .btn{border-radius:7px}
-.ticker{background:#d9dfcf;color:#354335}
-.featureIcon{background:#e4e7dc;color:#526b51;border-radius:12px}
-.specialProduct{background:#e8e4d9;border:1px solid #ddd6c9}
-.specialVisual{border-radius:12px;overflow:hidden}
-.reviewCard{background:#fffdf8;border:1px solid #e5dfd4}
-.cta{background:#d9dfcf;color:#263127}
-.footer{background:#191d1a}
-.footer h4{color:#d99573}
-.footer p,.footer a{color:#d0cec4}
-.footer .socialLink{display:inline-flex;width:max-content;min-width:112px;align-items:center;justify-content:center;margin:5px 7px 5px 0;padding:9px 13px;border:1px solid #596057;border-radius:999px;color:#f4f0e7;font-weight:800;transition:background .2s ease,border-color .2s ease,transform .2s ease}
-.footer .socialLink:hover{background:#354335;border-color:#d99573;color:#fff;transform:translateY(-2px)}
-.field,.formGroup input,.formGroup select,.formGroup textarea{border-radius:9px}
-.field:focus{outline:2px solid #c87552;outline-offset:1px}
-.drawer,.modal{border-radius:18px}
-.iconbtn,.menuBtn{border-radius:12px}
-@media(max-width:600px){.footer .socialLink{min-width:105px}.topline{font-size:10px;letter-spacing:.8px}}
-
-</style>
+/* THRIFT KICKS — refined monochrome + electric orange */
+:root{--ink:#151515;--cream:#F5F1E8;--orange:#FF6B24;--muted:#77736d;--line:#ded8ce;--white:#fffdf9;--green:#247a4b;--shadow:0 20px 58px #15151518}
+body{background:var(--cream);color:var(--ink)}.topline{background:var(--orange);color:#151515;letter-spacing:1.2px;font-weight:850}
+.header{background:#151515}.monogram{border-color:var(--orange);color:var(--orange);border-radius:8px;transform:none}
+.nav a:hover,.nav button:hover,.footer a:hover{color:var(--orange)}.hero{background:#151515}
+.heroText .eyebrow,.eyebrow{color:var(--orange)}.hero h1 span{color:var(--orange)}
+.heroVisual{background:radial-gradient(circle at 55% 45%,#514237 0,#292725 43%,#151515 78%)}
+.btn{background:var(--orange);color:#151515;border-radius:8px;font-weight:850;transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 10px 24px #15151522}
+.btn.dark{background:#151515;color:var(--cream)}.btn.line{border-color:#a9a197;color:#151515}
+.section{background:var(--cream)}.sectionHead h2,.specialCopy h2{letter-spacing:-1.2px}
+.product,.specialProduct,.reviewCard,.feature{border-radius:15px}
+.product{border:1px solid #e3ddd2;overflow:hidden;box-shadow:0 8px 24px #15151508;transition:transform .22s ease,box-shadow .22s ease}
+.product:hover{transform:translateY(-5px);box-shadow:0 18px 36px #15151514}
+.productImage{background:#ebe6dd}.productInfo{background:#fffdf9}.product .btn{border-radius:7px}
+.ticker{background:#151515;color:var(--cream)}.featureIcon{background:#ffe2d2;color:#b94a16;border-radius:12px}
+.specialProduct{background:#ebe5da;border:1px solid #ddd5c8}.specialVisual{border-radius:12px;overflow:hidden}
+.reviewCard{background:#fffdf9;border:1px solid #e5dfd4}.cta{background:#151515;color:var(--cream)}
+.footer{background:#151515}.footer h4{color:var(--orange)}.footer p,.footer a{color:#d4d0c9}
+.footer .socialLink{display:inline-flex;width:max-content;min-width:112px;align-items:center;justify-content:center;margin:5px 7px 5px 0;padding:9px 13px;border:1px solid #55514c;border-radius:999px;color:var(--cream);font-weight:800;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.footer .socialLink:hover{background:#34241d;border-color:var(--orange);color:#fff;transform:translateY(-2px)}
+.field,.formGroup input,.formGroup select,.formGroup textarea{border-radius:9px}.field:focus{outline:2px solid var(--orange);outline-offset:1px}
+.drawer,.modal{border-radius:18px}.iconbtn,.menuBtn{border-radius:12px}
+@media(max-width:600px){.footer .socialLink{min-width:105px}.topline{font-size:10px;letter-spacing:.8px}}</style>
 </head>
 <body>
-<div class="topline">DELIVERY ALL OVER PAKISTAN • FLAT RS. 200 • QUALITY CHECKED SNEAKERS</div>
+<div class="topline">DELIVERY ALL OVER PAKISTAN • FLAT RS. 250 • QUALITY CHECKED SNEAKERS</div>
 <header class="header">
  <div class="wrap headrow">
   <a class="brand" href="#home"><span class="monogram">TK</span><span>THRIFT KICKS</span></a>
@@ -130,7 +113,7 @@ body{background:#f4f0e7;color:#191d1a}
  <div class="filters" id="filters"><button class="filter active" onclick="filterBrand('All')">ALL</button><button class="filter" onclick="filterBrand('Nike')">NIKE</button><button class="filter" onclick="filterBrand('Adidas')">ADIDAS</button><button class="filter" onclick="filterBrand('Jordan')">JORDAN</button><button class="filter" onclick="filterBrand('Puma')">PUMA</button></div>
  <div class="products" id="products"></div>
 </div></section>
-<div class="featureBand"><div class="wrap features"><div class="feature"><div class="featureIcon">✓</div><div><b>QUALITY CHECKED</b><small>Condition details on every pair</small></div></div><div class="feature"><div class="featureIcon">↗</div><div><b>PAKISTAN-WIDE DELIVERY</b><small>Flat Rs. 200 delivery fee</small></div></div><div class="feature"><div class="featureIcon">♡</div><div><b>SMARTER FINDS</b><small>Great style, more accessible prices</small></div></div></div></div>
+<div class="featureBand"><div class="wrap features"><div class="feature"><div class="featureIcon">✓</div><div><b>QUALITY CHECKED</b><small>Condition details on every pair</small></div></div><div class="feature"><div class="featureIcon">↗</div><div><b>PAKISTAN-WIDE DELIVERY</b><small>Flat Rs. 250 delivery fee</small></div></div><div class="feature"><div class="featureIcon">♡</div><div><b>SMARTER FINDS</b><small>Great style, more accessible prices</small></div></div></div></div>
 <section class="section" id="reviews"><div class="wrap"><div class="sectionHead"><div><div class="eyebrow">REAL CUSTOMER FEEDBACK</div><h2>Reviews from our community.</h2><p class="help">Reviews appear publicly after approval by our team.</p></div></div><div id="customerReviews" class="reviews"><div class="empty">Loading customer reviews…</div></div><div class="reviewForm"><h3>Share your experience</h3><form onsubmit="submitCustomerReview(event)"><div class="formGrid"><div class="formGroup"><label>YOUR NAME</label><input class="field" name="customer_name" required minlength="2" maxlength="60"></div><div class="formGroup"><label>YOUR RATING</label><select class="field" name="rating" required><option value="5">★★★★★ — Excellent</option><option value="4">★★★★ — Great</option><option value="3">★★★ — Good</option><option value="2">★★ — Fair</option><option value="1">★ — Poor</option></select></div><div class="formGroup full"><label>YOUR REVIEW</label><textarea class="field" name="review_text" required minlength="10" maxlength="800" rows="4" placeholder="Tell others about your experience…"></textarea></div><div class="formGroup full"><button class="btn">SUBMIT REVIEW</button></div></div></form><p class="help">Your review will appear after approval.</p></div></div></section>
 <section class="cta"><div class="wrap ctaRow"><div><h2>Your next pair is waiting.</h2><p>Have a question about size, condition, or availability?</p></div><a class="btn dark" href="https://wa.me/923292307540" target="_blank">CHAT ON WHATSAPP ↗</a></div></section>
 </main>
@@ -138,7 +121,7 @@ body{background:#f4f0e7;color:#191d1a}
  <div><a class="brand" href="#home"><span class="monogram">TK</span><span>THRIFT KICKS</span></a><p>Curated pre-loved sneakers. Better finds, better stories.</p></div>
  <div><h4>EXPLORE</h4><a href="#shop">Shop all</a><a href="#reviews">Customer reviews</a><a href="#" onclick="openTrack();return false">Track your order</a><a href="#" onclick="openAccount();return false">My account</a></div>
  <div><h4>CONTACT</h4><a href="mailto:thriftkickcustomersupport@gmail.com">thriftkickcustomersupport@gmail.com</a><a href="https://wa.me/923292307540" target="_blank">WhatsApp: 03292307540</a><p>Metroville, SITE Area, Karachi, Pakistan</p></div>
- <div><h4>FOLLOW / SUPPORT</h4><a class="socialLink" href="https://www.instagram.com/thriftkick_official/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="socialLink" href="https://www.tiktok.com/@thriftkickspk" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="mailto:thriftkickcustomersupport@gmail.com">Email support</a><p>We deliver across Pakistan. Flat Rs. 200 delivery fee.</p></div>
+ <div><h4>FOLLOW / SUPPORT</h4><a class="socialLink" href="https://www.instagram.com/thriftkick_official/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="socialLink" href="https://www.tiktok.com/@thriftkickspk" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="mailto:thriftkickcustomersupport@gmail.com">Email support</a><p>We deliver across Pakistan. Flat Rs. 250 delivery fee.</p></div>
  </div><div class="copyright"><span>© 2026 THRIFT KICKS. ALL RIGHTS RESERVED.</span><span>BUILT FOR THE LOVE OF SNEAKERS.</span></div></div></footer>
 
 <div class="drawerBackdrop" id="cartBackdrop" onclick="if(event.target===this)closeCart()"><aside class="drawer"><div class="drawerHead"><h2>Your Cart</h2><button class="close" onclick="closeCart()">×</button></div><div id="cartItems"></div><div class="summary" id="cartSummary"></div></aside></div>
@@ -146,7 +129,7 @@ body{background:#f4f0e7;color:#191d1a}
 <div class="toast" id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const DELIVERY=200;
+const DELIVERY=250;
 const SUPABASE_URL='https://nioweixqwevoecgfcdjd.supabase.co';
 const SUPABASE_KEY='sb_publishable_6MoGaBoOPQ4bsw8C_hClUQ_aDPeFYvn';
 const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
